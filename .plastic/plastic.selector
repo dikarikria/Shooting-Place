@@ -1,0 +1,4 @@
+repository "Shooting Place/Shooting Place 2026-11-26_12-55-53@18968434147732@cloud"
+  path "/"
+    br "/main"
+    co "/main"
